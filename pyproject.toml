@@ -1,0 +1,6 @@
+[project]
+name="techfinity-catalog-processor"
+version="0.1.0"
+description="Techfinity catalog processor"
+requires-python=">=3.12"
+dependencies=["pandas","openpyxl","playwright","rapidfuzz","loguru","pydantic","PySide6"]
